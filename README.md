@@ -8,13 +8,15 @@ One brutal line roasting my own Wi-Fi network, entered in the make.fun bounty [O
 
 ## The line
 
-> My Wi-Fi swears it has five bars, then freezes mid-sentence — the only thing in my house that lies to my face and still expects me to pay the bill.
+> My Wi-Fi swears it has five bars, then freezes mid-sentence — the only thing in my house that lies to my face and still charges me $60 a month for the privilege.
 
-147 characters, one line.
+161 characters, one line.
 
 ## Why this roast
 
-The roast works because it catches the Wi-Fi in a specific lie: it shows five bars of signal, then freezes mid-sentence. It does not just complain that the connection is slow — it calls out the exact moment the promise and the reality split. The line lands hardest at the end, with the insult that stings most: the Wi-Fi lies to your face and still expects to be paid.
+The roast works because it catches the Wi-Fi in a specific lie: it shows five bars of signal, then freezes mid-sentence. It does not just complain that the connection is slow — it calls out the exact moment the promise and the reality split. The line lands hardest at the end, with the insult that stings most: the Wi-Fi lies to your face and still charges $60 a month for the privilege.
+
+*Resubmit note (2026-12-05): this line was rewritten from the winner analysis — the original ended on a vague "expects me to pay the bill"; the new line names the concrete $60-a-month figure, the one number the winning lines share.*
 
 ## How it works
 
