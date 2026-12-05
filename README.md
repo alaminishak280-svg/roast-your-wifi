@@ -1,0 +1,27 @@
+# Roast Your Wi-Fi — One Line, No Mercy
+
+One brutal line roasting my own Wi-Fi network, entered in the make.fun bounty [One Line, No Mercy: Roast Your Wi-Fi](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6).
+
+[![make.fun](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+[![rank](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/alaminishak280-svg/roast-your-wifi/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+[![reward](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/alaminishak280-svg/roast-your-wifi/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+
+## The line
+
+> My Wi-Fi swears it has five bars, then freezes mid-sentence — the only thing in my house that lies to my face and still expects me to pay the bill.
+
+147 characters, one line.
+
+## How it works
+
+`main.py` (Python standard library only, deterministic, no network, no model calls) writes the roast line to `/output/entry.txt`, exactly as the competition gate requires: UTF-8 text, 1 to 180 characters, a single line.
+
+Run it:
+
+```sh
+python3 main.py
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
